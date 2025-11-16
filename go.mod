@@ -1,9 +1,9 @@
 module github.com/mazrean/isucon-go-tools/v2
 
-go 1.22.6
+go 1.24.0
 
 require (
-	connectrpc.com/connect v1.18.1
+	connectrpc.com/connect v1.19.1
 	github.com/gostaticanalysis/analysisutil v0.7.1
 	github.com/grafana/pyroscope v1.12.0
 	github.com/grafana/pyroscope-go v1.2.0
@@ -81,5 +81,5 @@ require (
 	github.com/prometheus/procfs v0.15.1 // indirect
 	golang.org/x/exp v0.0.0-20240119083558-1b970713d09a
 	golang.org/x/sys v0.30.0 // indirect
-	google.golang.org/protobuf v1.36.1 // indirect
+	google.golang.org/protobuf v1.36.9 // indirect
 )
